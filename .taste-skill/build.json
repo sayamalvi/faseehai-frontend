@@ -1,0 +1,11 @@
+{
+ "page": "dist/index.html",
+ "url": null,
+ "root": "dist",
+ "kind": "software",
+ "category": "AI voice language tutor",
+ "primary": "Connect",
+ "rounds": 3,
+ "start": "2026-12-07T01:19:24.866Z",
+ "by": "gate.mjs --start"
+}

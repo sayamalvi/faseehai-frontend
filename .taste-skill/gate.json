@@ -1,0 +1,546 @@
+{
+ "start": "2026-12-07T01:19:24.866Z",
+ "round": 2,
+ "idle": 0,
+ "errors": 0,
+ "status": "fail",
+ "history": [
+  {
+   "at": "2026-12-07T01:24:51.017Z",
+   "mode": "manual",
+   "status": "fail",
+   "fails": 17,
+   "round": 1,
+   "reused": false,
+   "stopHookActive": false
+  },
+  {
+   "at": "2026-12-07T01:26:22.686Z",
+   "mode": "manual",
+   "status": "fail",
+   "fails": 14,
+   "round": 2,
+   "reused": false,
+   "stopHookActive": false
+  }
+ ],
+ "max": 3,
+ "marker": {
+  "page": "dist/index.html",
+  "url": null,
+  "root": "dist",
+  "kind": "software",
+  "category": "AI voice language tutor",
+  "primary": "Connect",
+  "rounds": 3,
+  "start": "2026-12-07T01:19:24.866Z",
+  "by": "gate.mjs --start"
+ },
+ "manual": true,
+ "roundKey": "553d99b9922457d8:da39a3ee",
+ "roundFree": false,
+ "idleFree": false,
+ "blockKey": null,
+ "fp": "553d99b9922457d8",
+ "page": "dist/index.html",
+ "found": {
+  "fails": [
+   {
+    "check": "no-visual",
+    "where": "main#main-content > section.hero.flex-1 \"Your AI voice language tutor\"",
+    "msg": "pictures, effects and mocks cover 4% of this section; a feature section needs a visual (about 25% or more)",
+    "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "no-visual"
+    ],
+    "wheres": [
+     "main#main-content > section.hero.flex-1 \"Your AI voice language tutor\""
+    ]
+   },
+   {
+    "check": "hero-enter",
+    "where": "main#main-content > section.hero.flex-1",
+    "msg": "the hero does not enter on load: no data-enter on the hero and no head line setting html.m-enter (motion.md, The hero's entrance)",
+    "fix": "put data-enter on the hero <section> and keep the head line from starter.html that sets html.m-enter",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "hero-enter"
+    ],
+    "wheres": [
+     "main#main-content > section.hero.flex-1"
+    ]
+   },
+   {
+    "check": "moment-none",
+    "where": "(the page)",
+    "msg": "a software page (--type) deals no moment: every kind carries one, two on a long page (moments.md)",
+    "fix": "deal one (moments.mjs pick --page software) and mount it in its own section",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "moment-none"
+    ],
+    "wheres": [
+     "(the page)"
+    ]
+   },
+   {
+    "check": "container-edges",
+    "where": "div#root > div.min-h-dvh.w-full > header.fixed.top-0 \"faseehaiAppearanceN\"",
+    "msg": "the nav's content runs 169px from the left and 116px from the right (read from its outermost blocks: no .wrap): the page's container starts at 80px; 169 and 116px are not one margin; the margin is 64-120px at 1440px (one container, equal margins, 2px either way) (SR-6)",
+    "fix": "use one container on every section and the nav (.wrap): one margin left and right, 64-120px on a desktop, 16-24px on a phone",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "container-edges"
+    ],
+    "wheres": [
+     "div#root > div.min-h-dvh.w-full > header.fixed.top-0 \"faseehaiAppearanceN\""
+    ]
+   },
+   {
+    "check": "container-edges",
+    "where": "div#root \"Skip to studiofaseehaiAppearanceNYour AI\"",
+    "msg": "a <div> at the top of the page, outside header.nav, main, footer.closing and nav.actionbar (SR-6)",
+    "fix": "build the page as header.nav, a main of sections (each one in-flow .wrap plus background layers) and footer.closing",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "container-edges"
+    ],
+    "wheres": [
+     "div#root \"Skip to studiofaseehaiAppearanceNYour AI\""
+    ]
+   },
+   {
+    "check": "container-edges",
+    "where": "main#main-content > section.hero.flex-1 > div.wrap.flex-1 \"Your AI voice language tutor6 languages \"",
+    "msg": "the hero's .wrap holds 2 children, 0 of them .hero-text: one .hero-text and at most one strip (SR-6)",
+    "fix": "build the page as header.nav, a main of sections (each one in-flow .wrap plus background layers) and footer.closing",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "container-edges"
+    ],
+    "wheres": [
+     "main#main-content > section.hero.flex-1 > div.wrap.flex-1 \"Your AI voice language tutor6 languages \""
+    ]
+   },
+   {
+    "check": "container-edges",
+    "where": "div.flex-1.min-h-0 > div.my-auto.py-3 > div.text-left.space-y-1 > p.text-sm.font-medium \"Practice English with Charon\"",
+    "msg": "1 text block starts on a left line at x 365, 285px from the container's left: text starts on the container's left, or on one split line (x 623, 732, 841) (SR-6)",
+    "fix": "start the text on the container's left, or on the one split line every split shares",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "container-edges"
+    ],
+    "wheres": [
+     "div.flex-1.min-h-0 > div.my-auto.py-3 > div.text-left.space-y-1 > p.text-sm.font-medium \"Practice English with Charon\""
+    ]
+   },
+   {
+    "check": "container-edges",
+    "where": "div.flex-1.min-h-0 > div.my-auto.py-3 > div.text-left.space-y-1 > p.text-xs \"Select your preferences above and connec\"",
+    "msg": "1 text block starts on a left line at x 270, 190px from the container's left: text starts on the container's left, or on one split line (x 623, 732, 841) (SR-6)",
+    "fix": "start the text on the container's left, or on the one split line every split shares",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "container-edges"
+    ],
+    "wheres": [
+     "div.flex-1.min-h-0 > div.my-auto.py-3 > div.text-left.space-y-1 > p.text-xs \"Select your preferences above and connec\""
+    ]
+   },
+   {
+    "check": "container-edges",
+    "where": "div.flex.flex-col:nth-of-type(3) > div.flex.flex-col > label.flex.items-center > span \"Microphone\"",
+    "msg": "1 text block starts on a left line at x 153, 73px from the container's left: text starts on the container's left, or on one split line (x 623, 732, 841) (and 3 more like it: x 133, x 104, \"Your AI voice language t\") (SR-6)",
+    "fix": "start the text on the container's left, or on the one split line every split shares",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "container-edges"
+    ],
+    "wheres": [
+     "div.flex.flex-col:nth-of-type(3) > div.flex.flex-col > label.flex.items-center > span \"Microphone\""
+    ]
+   },
+   {
+    "check": "split-pair",
+    "where": "main#main-content > section.hero.flex-1 > div.wrap.flex-1 > div.flex-1.min-h-0 \"LanguageEnglish (United States)English (\"",
+    "msg": "the split's columns are off the page's one pair of lines: its right column starts at x 834, on none of the split lines 623 (k=5), 732 (k=6), 841 (k=7) (SR-8)",
+    "fix": "start every split's right column on one shared line (wrap.left + k x (width + 24) / 12, k 5, 6 or 7; 6 on a place page) and end the left one 24px before it",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "split-pair"
+    ],
+    "wheres": [
+     "main#main-content > section.hero.flex-1 > div.wrap.flex-1 > div.flex-1.min-h-0 \"LanguageEnglish (United States)English (\""
+    ]
+   },
+   {
+    "check": "edge-left",
+    "where": "section.hero.flex-1 p.text-xs.font-medium \"6 languages · 4 AI voices · Loca\"",
+    "msg": "starts at x 1125.3; the lines are 104 and the column starts",
+    "fix": "start it on the .wrap left line",
+    "widths": [
+     1440
+    ],
+    "from": "layout",
+    "ids": [
+     "edge-left"
+    ],
+    "wheres": [
+     "section.hero.flex-1 p.text-xs.font-medium \"6 languages · 4 AI voices · Loca\""
+    ]
+   },
+   {
+    "check": "edge-left",
+    "where": "section.hero.flex-1 div.flex.flex-col \"Skill LevelBasicIntermediateAdva\"",
+    "msg": "starts at x 284.6; the lines are 104 and the column starts",
+    "fix": "start it on the .wrap left line",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "layout",
+    "ids": [
+     "edge-left"
+    ],
+    "wheres": [
+     "section.hero.flex-1 div.flex.flex-col \"Skill LevelBasicIntermediateAdva\""
+    ]
+   },
+   {
+    "check": "edge-left",
+    "where": "section.hero.flex-1 div.flex.flex-col \"Conversation TopicFree ChatParty\"",
+    "msg": "starts at x 465.2; the lines are 104 and the column starts",
+    "fix": "start it on the .wrap left line",
+    "widths": [
+     1440
+    ],
+    "from": "layout",
+    "ids": [
+     "edge-left"
+    ],
+    "wheres": [
+     "section.hero.flex-1 div.flex.flex-col \"Conversation TopicFree ChatParty\""
+    ]
+   },
+   {
+    "check": "edge-left",
+    "where": "section.hero.flex-1 div.flex.flex-col \"AI Voice PersonaCharon · Informa\"",
+    "msg": "starts at x 645.7; the lines are 104 and the column starts",
+    "fix": "start it on the .wrap left line",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "layout",
+    "ids": [
+     "edge-left"
+    ],
+    "wheres": [
+     "section.hero.flex-1 div.flex.flex-col \"AI Voice PersonaCharon · Informa\""
+    ]
+   }
+  ],
+  "warns": [
+   {
+    "check": "copy-buttons",
+    "where": "header.fixed.top-0 > div.mx-auto.h-full > div.flex.items-center:nth-of-type(2) > button.inline-flex.items-center:nth-of-type(1) \"Appearance\"",
+    "msg": "\"Appearance\" does not start with a verb (book, buy, try, start, get, see...) (and 1 more like it: \"Connect\")",
+    "fix": "label buttons with a verb and what the visitor gets (\"Book a room\", \"Start free trial\")",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "share-meta",
+    "where": "head",
+    "msg": "the head lacks og:image, twitter:card, an icon, theme-color: a shared link shows no picture or title of its own",
+    "fix": "copy the head block of starter.html: og tags, twitter:card, the icon and theme-color (references/system.md, Head)",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "visual-caption",
+    "where": "div.flex-1.min-h-0 > div.my-auto.py-3 > div.text-left.space-y-1 > p.text-sm.font-medium \"Practice English with Charon\"",
+    "msg": "a muted 14px line of 1 row sits 12px under the drawing (svg): it reads as a caption: \"Practice English with Charon\"; no caption or description under any image, render or visual (house rule)",
+    "fix": "take the line away: no caption or description under, over or on any image, render or visual; a licence credit goes in one footer line",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   }
+  ],
+  "crashed": [],
+  "seconds": {
+   "consistency": 45,
+   "layout": 13
+  }
+ },
+ "open": [
+  {
+   "check": "no-visual",
+   "where": "main#main-content > section.hero.flex-1 \"Your AI voice language tutor\"",
+   "msg": "pictures, effects and mocks cover 4% of this section; a feature section needs a visual (about 25% or more)",
+   "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "no-visual"
+   ],
+   "wheres": [
+    "main#main-content > section.hero.flex-1 \"Your AI voice language tutor\""
+   ]
+  },
+  {
+   "check": "hero-enter",
+   "where": "main#main-content > section.hero.flex-1",
+   "msg": "the hero does not enter on load: no data-enter on the hero and no head line setting html.m-enter (motion.md, The hero's entrance)",
+   "fix": "put data-enter on the hero <section> and keep the head line from starter.html that sets html.m-enter",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "hero-enter"
+   ],
+   "wheres": [
+    "main#main-content > section.hero.flex-1"
+   ]
+  },
+  {
+   "check": "moment-none",
+   "where": "(the page)",
+   "msg": "a software page (--type) deals no moment: every kind carries one, two on a long page (moments.md)",
+   "fix": "deal one (moments.mjs pick --page software) and mount it in its own section",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "moment-none"
+   ],
+   "wheres": [
+    "(the page)"
+   ]
+  },
+  {
+   "check": "container-edges",
+   "where": "div#root > div.min-h-dvh.w-full > header.fixed.top-0 \"faseehaiAppearanceN\"",
+   "msg": "the nav's content runs 169px from the left and 116px from the right (read from its outermost blocks: no .wrap): the page's container starts at 80px; 169 and 116px are not one margin; the margin is 64-120px at 1440px (one container, equal margins, 2px either way) (SR-6)",
+   "fix": "use one container on every section and the nav (.wrap): one margin left and right, 64-120px on a desktop, 16-24px on a phone",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "container-edges"
+   ],
+   "wheres": [
+    "div#root > div.min-h-dvh.w-full > header.fixed.top-0 \"faseehaiAppearanceN\""
+   ]
+  },
+  {
+   "check": "container-edges",
+   "where": "div#root \"Skip to studiofaseehaiAppearanceNYour AI\"",
+   "msg": "a <div> at the top of the page, outside header.nav, main, footer.closing and nav.actionbar (SR-6)",
+   "fix": "build the page as header.nav, a main of sections (each one in-flow .wrap plus background layers) and footer.closing",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "container-edges"
+   ],
+   "wheres": [
+    "div#root \"Skip to studiofaseehaiAppearanceNYour AI\""
+   ]
+  },
+  {
+   "check": "container-edges",
+   "where": "main#main-content > section.hero.flex-1 > div.wrap.flex-1 \"Your AI voice language tutor6 languages \"",
+   "msg": "the hero's .wrap holds 2 children, 0 of them .hero-text: one .hero-text and at most one strip (SR-6)",
+   "fix": "build the page as header.nav, a main of sections (each one in-flow .wrap plus background layers) and footer.closing",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "container-edges"
+   ],
+   "wheres": [
+    "main#main-content > section.hero.flex-1 > div.wrap.flex-1 \"Your AI voice language tutor6 languages \""
+   ]
+  },
+  {
+   "check": "container-edges",
+   "where": "div.flex-1.min-h-0 > div.my-auto.py-3 > div.text-left.space-y-1 > p.text-sm.font-medium \"Practice English with Charon\"",
+   "msg": "1 text block starts on a left line at x 365, 285px from the container's left: text starts on the container's left, or on one split line (x 623, 732, 841) (SR-6)",
+   "fix": "start the text on the container's left, or on the one split line every split shares",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "container-edges"
+   ],
+   "wheres": [
+    "div.flex-1.min-h-0 > div.my-auto.py-3 > div.text-left.space-y-1 > p.text-sm.font-medium \"Practice English with Charon\""
+   ]
+  },
+  {
+   "check": "container-edges",
+   "where": "div.flex-1.min-h-0 > div.my-auto.py-3 > div.text-left.space-y-1 > p.text-xs \"Select your preferences above and connec\"",
+   "msg": "1 text block starts on a left line at x 270, 190px from the container's left: text starts on the container's left, or on one split line (x 623, 732, 841) (SR-6)",
+   "fix": "start the text on the container's left, or on the one split line every split shares",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "container-edges"
+   ],
+   "wheres": [
+    "div.flex-1.min-h-0 > div.my-auto.py-3 > div.text-left.space-y-1 > p.text-xs \"Select your preferences above and connec\""
+   ]
+  },
+  {
+   "check": "container-edges",
+   "where": "div.flex.flex-col:nth-of-type(3) > div.flex.flex-col > label.flex.items-center > span \"Microphone\"",
+   "msg": "1 text block starts on a left line at x 153, 73px from the container's left: text starts on the container's left, or on one split line (x 623, 732, 841) (and 3 more like it: x 133, x 104, \"Your AI voice language t\") (SR-6)",
+   "fix": "start the text on the container's left, or on the one split line every split shares",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "container-edges"
+   ],
+   "wheres": [
+    "div.flex.flex-col:nth-of-type(3) > div.flex.flex-col > label.flex.items-center > span \"Microphone\""
+   ]
+  },
+  {
+   "check": "split-pair",
+   "where": "main#main-content > section.hero.flex-1 > div.wrap.flex-1 > div.flex-1.min-h-0 \"LanguageEnglish (United States)English (\"",
+   "msg": "the split's columns are off the page's one pair of lines: its right column starts at x 834, on none of the split lines 623 (k=5), 732 (k=6), 841 (k=7) (SR-8)",
+   "fix": "start every split's right column on one shared line (wrap.left + k x (width + 24) / 12, k 5, 6 or 7; 6 on a place page) and end the left one 24px before it",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "split-pair"
+   ],
+   "wheres": [
+    "main#main-content > section.hero.flex-1 > div.wrap.flex-1 > div.flex-1.min-h-0 \"LanguageEnglish (United States)English (\""
+   ]
+  },
+  {
+   "check": "edge-left",
+   "where": "section.hero.flex-1 p.text-xs.font-medium \"6 languages · 4 AI voices · Loca\"",
+   "msg": "starts at x 1125.3; the lines are 104 and the column starts",
+   "fix": "start it on the .wrap left line",
+   "widths": [
+    1440
+   ],
+   "from": "layout",
+   "ids": [
+    "edge-left"
+   ],
+   "wheres": [
+    "section.hero.flex-1 p.text-xs.font-medium \"6 languages · 4 AI voices · Loca\""
+   ]
+  },
+  {
+   "check": "edge-left",
+   "where": "section.hero.flex-1 div.flex.flex-col \"Skill LevelBasicIntermediateAdva\"",
+   "msg": "starts at x 284.6; the lines are 104 and the column starts",
+   "fix": "start it on the .wrap left line",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "layout",
+   "ids": [
+    "edge-left"
+   ],
+   "wheres": [
+    "section.hero.flex-1 div.flex.flex-col \"Skill LevelBasicIntermediateAdva\""
+   ]
+  },
+  {
+   "check": "edge-left",
+   "where": "section.hero.flex-1 div.flex.flex-col \"Conversation TopicFree ChatParty\"",
+   "msg": "starts at x 465.2; the lines are 104 and the column starts",
+   "fix": "start it on the .wrap left line",
+   "widths": [
+    1440
+   ],
+   "from": "layout",
+   "ids": [
+    "edge-left"
+   ],
+   "wheres": [
+    "section.hero.flex-1 div.flex.flex-col \"Conversation TopicFree ChatParty\""
+   ]
+  },
+  {
+   "check": "edge-left",
+   "where": "section.hero.flex-1 div.flex.flex-col \"AI Voice PersonaCharon · Informa\"",
+   "msg": "starts at x 645.7; the lines are 104 and the column starts",
+   "fix": "start it on the .wrap left line",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "layout",
+   "ids": [
+    "edge-left"
+   ],
+   "wheres": [
+    "section.hero.flex-1 div.flex.flex-col \"AI Voice PersonaCharon · Informa\""
+   ]
+  }
+ ],
+ "waived": [],
+ "warnCount": 3,
+ "at": "2026-12-07T01:26:22.687Z"
+}
